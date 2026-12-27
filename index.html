@@ -15,7 +15,7 @@
   var isIOS=/iPad|iPhone|iPod/.test(ua)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
   if(isIOS){location.replace(ios);}
   else if(/Android/i.test(ua)){location.replace(and);}
-  else{var l=(navigator.language||'en').slice(0,2);var ok=['en','de','fr','es','it','pl','ro','nl','bg','tr'];if(l!=='en'&&ok.indexOf(l)>-1)location.replace('/'+l);}
+  else{var l=(navigator.language||'en').slice(0,2);var ok=['en','de','fr','es','it','pl','ro','nl','bg','tr','ja','pt','hu','el','da','sv','kk'];if(l!=='en'&&ok.indexOf(l)>-1)location.replace('/'+l);}
 })();
 </script>
 <style>
